@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+/* Minimal global tweaks — utility classes do the heavy lifting */
+body {
+  @apply bg-slate-100 text-slate-900 antialiased;
+}

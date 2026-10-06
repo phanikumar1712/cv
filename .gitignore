@@ -1,0 +1,59 @@
+# ---------- Environment / secrets ----------
+.env
+.env.local
+.env.*.local
+backend/.env
+frontend/.env
+
+# Firebase service account credentials — NEVER commit these
+*-firebase-adminsdk-*.json
+*-firebase-adminsdk-*.json.b64
+firebase-service-account*.json
+serviceAccountKey.json
+*.pem
+*.key
+
+# ---------- Datasets (large, user-supplied) ----------
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+*.zip
+*.tar
+*.tar.gz
+*.7z
+
+# ---------- ML artifacts (large binaries) ----------
+models/*.keras
+models/*.h5
+models/*.ckpt
+models/confusion_matrix.png
+
+# NOTE: models/class_names.json and models/metrics.json ARE committed
+# (small, text-based, and useful for the API to know the classes).
+
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ---------- Node ----------
+node_modules/
+dist/
+*.local
+npm-debug.log*
+
+# ---------- Editors / OS ----------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Held-out "new images" for post-training verification (never trained on)
+data/new_images/
