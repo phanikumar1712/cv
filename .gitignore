@@ -4,6 +4,8 @@
 .env.*.local
 backend/.env
 frontend/.env
+.claude
+.freebuff
 
 # Firebase service account credentials — NEVER commit these
 *-firebase-adminsdk-*.json
